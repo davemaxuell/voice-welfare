@@ -11,6 +11,10 @@
 
 한국어·영어·중국어·일본어로 대화할 수 있습니다. 마이크를 쓰기 어려울 때는 대화 창에 직접 입력하세요.
 
+## 청음 대화 화면
+
+[![청음 대화 창. 위쪽의 ‘장애인연금 알아보기’를 선택하면 아래 입력란에 ‘장애인연금 얼마 받아?’가 채워집니다. 입력란 아래에는 대화 시작과 음성 입력 버튼이 있고, 오른쪽에는 현재 작업과 음성 설정이 있습니다.](graphics/readme/cheongeum-workspace.png)](graphics/readme/cheongeum-workspace.png)
+
 ## 처음 시작하기
 
 **Windows 설치 파일을 받았다면** `Cheongeum-Setup-버전.exe`를 실행한 뒤 시작 메뉴에서 **청음**을 여세요. 설치본에는 브라우저가 포함되어 있습니다. GitHub에 공개된 설치 파일이 없을 때는 아래의 소스 실행 방법을 이용하세요. [릴리스 목록](https://github.com/davemaxuell/voice-welfare/releases) · [소스에서 실행하기](#소스에서-실행하기)
