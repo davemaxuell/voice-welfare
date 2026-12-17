@@ -1,0 +1,8 @@
+# Reviewed false positives. The repo's other branches keep Cheongeum's history,
+# and its redaction test fixtures contain the fake key "key sk-abcdefghij".
+ca6653d170df544ada1606967264f6123163cb59:tests/fixtures/session/generate.py:generic-api-key:51
+ca6653d170df544ada1606967264f6123163cb59:tests/fixtures/session/task-review.json:generic-api-key:1
+05b7a8e6d5ded666f327ccf0de424dae66c89b07:tests/fixtures/session/generate.py:generic-api-key:51
+05b7a8e6d5ded666f327ccf0de424dae66c89b07:tests/fixtures/session/task-review.json:generic-api-key:1
+2de2e097b9d766747dffa817b19adc12a425d38b:tests/fixtures/session/generate.py:generic-api-key:51
+2de2e097b9d766747dffa817b19adc12a425d38b:tests/fixtures/session/task-review.json:generic-api-key:1
